@@ -40,7 +40,7 @@ faq_sheet:
 knowledge_graph:
   - title: "Programmiersprachen"
     values:
-    - "Go(lang) (+++), Python (+++), Typescript / Javascript (+++), Ruby (+++), PHP (++), Java (+), SQL (+)"
+    - "Go(lang) (+++), Python (+++), Typescript / Javascript (+++), Ruby (+++), Rust (++), PHP (++), Java (+), SQL (+)"
   - title: "Protokolle"
     values:
     - "GRPC (+++), SPIFFE (+++), SPIRE (+++), OAuth (+++), OpenID Connect / OIDC (+++), HTTP (+++), Protobuf / GRPC (+++), MQTT (+++), SMTP (++), Kafka (++)"
