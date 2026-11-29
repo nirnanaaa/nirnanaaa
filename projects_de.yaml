@@ -43,7 +43,7 @@ knowledge_graph:
     - "Go(lang) (+++), Python (+++), Typescript / Javascript (+++), Ruby (+++), PHP (++), Java (+), SQL (+)"
   - title: "Protokolle"
     values:
-    - "GRPC (+++), OAuth (+++), OpenID Connect / OIDC (+++), HTTP (+++), Protobuf / GRPC (+++), MQTT (+++), SMTP (++), Kafka (++)"
+    - "GRPC (+++), SPIFFE (+++), SPIRE (+++), OAuth (+++), OpenID Connect / OIDC (+++), HTTP (+++), Protobuf / GRPC (+++), MQTT (+++), SMTP (++), Kafka (++)"
   - title: "Compute"
     values:
     - "Kubernetes (+++) with CRI-O / Docker / Kata, Fargate / ECS (+++), AWS Lambda (+++), Linux / MacOS administration in on-premise environments"
@@ -87,7 +87,7 @@ history:
     role: Technical Product Lead
     start: 06/2026
     end: ""
-    tech: Go, Kubernetes, Open Source, Produktmanagement
+    tech: Go, Istio, Kubernetes, Open Source, Produktmanagement
     clientLink: www.aoe.com
     clientLogo: /clients/konfidence.svg
     shortSummary: Projektleitung und strategische Produktausrichtung für Project Konfidence mit einem Team von 15 Personen
@@ -101,7 +101,7 @@ history:
     role: Staff Software Developer
     start: 10/2024
     end: "05/2026"
-    tech: Golang, Kubernetes
+    tech: Golang, Spire, Kubernetes, Zero-Trust Architekturen, TOFU (Trust on First Use)
     clientLink: wilde-it.com
     clientLogo: /clients/wilde-it.svg
     shortSummary: Design und Entwicklung einer Mehrstufigen, Workflow basierten Data-Processing-Pipeline
@@ -118,7 +118,7 @@ history:
     role: Dev-Ops und Platform-Engineer
     start: 05/2024
     end: "10/2024"
-    tech: AWS, Golang, Saltstack
+    tech: AWS, Golang, Saltstack, OIDC, Zero-Trust
     clientLink: teleson.de
     clientLogo: /clients/teleson.png
     shortSummary: AWS Cloud Migration und Einfuehrung von Cloud und Sicherheitspraktiken
@@ -129,7 +129,7 @@ history:
     - Einfuehrung von CI/CD-Pipelines auf GitHub Actions zur Eliminierung manueller Deployment-Schritte, wodurch die Anzahl erforderlicher Admin-Interaktionen pro Deployment auf nahezu null reduziert wurde
     - Einfuehrung containerisierter Architektur auf EKS als Ersatz fuer langsame EC2-Instance-Rebuilds, wodurch die Deployment-Zeit von ueber 30 Minuten auf unter 2 Minuten reduziert wurde
   - client: Juratherm GmbH
-    tech: Kubernetes, AWS, Go, IoT
+    tech: Kubernetes, AWS, Go, IoT, Zero-Trust, OIDC, Rust, SPIFFE, SPIRE, Envoy
     industry: Industrie
     start: 05/2018
     end: ""
@@ -147,7 +147,7 @@ history:
     role: Software Entwickler und Dev-Ops
     start: mehrere, zuletzt 10/2022
     end: "06/2024"
-    tech: Golang, Kubernetes, Harbor, AWS, Gitlab, Vmware vRa/vRo
+    tech: Golang, Kubernetes, Harbor, AWS, Gitlab, Vmware vRa/vRo, OIDC
     clientLink: enbw.com
     clientLogo: /clients/enbw.png
     shortSummary: Kubernetes On-Premise Infrastructure and OS patch automation tooling
@@ -162,7 +162,7 @@ history:
     role: Software Entwickler and Dev-Ops
     start: 06/2019 - 11/2019, 07/2021
     end: "08/2022"
-    tech: Kubernetes, Golang, AWS, CDK
+    tech: Kubernetes, Golang, AWS, CDK, Zero-Trust, OIDC
     clientLink: immobilienscout24.de
     clientLogo: /clients/is24.webp
     shortSummary: Company-wide hosting platform for microservices and AWS account migration
