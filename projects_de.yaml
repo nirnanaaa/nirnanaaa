@@ -1,83 +1,86 @@
 introduction: |
-  Freiberuflicher Software-Entwickler und Plattform-Architekt seit 2015 mit Schwerpunkt auf Go, Kubernetes und AWS.
-  Ich entwickle verteilte Systeme, interne Plattformen und Automatisierungsloesungen — ueberwiegend in Umgebungen mit mehreren Hundert Entwicklern und Tausenden von Services.
-  Meine Arbeit bewegt sich an der Schnittstelle von Backend-Entwicklung und Infrastruktur: eigene Kubernetes-Controller, CI/CD-Pipelines, Cloud-Migrationen und Werkzeuge fuer Entwicklerteams.
-  Einfachheit, Zuverlaessigkeit und Wartbarkeit stehen bei mir an erster Stelle.
+  Freiberuflicher Technical Lead und Cloud-Architekt seit 2015 mit Schwerpunkt auf Go, Kubernetes-Operatoren und AWS.
+  Ich verantworte komplexe Plattformprojekte von der Architektur bis in den Produktivbetrieb – zuletzt als Projektleitung mit Produktverantwortung für ein 15-köpfiges Team, mit dem ich Konfidence in sechs Monaten von der Idee zur Open-Source-Veröffentlichung gebracht habe.
+  Schwerpunkte: eigene Kubernetes-Controller und CRDs in Go, Architektur großer verteilter Systeme und Sicherheitsinfrastruktur mit PKI, Zero-Trust-Architekturen, SPIFFE/SPIRE und OAuth 2.0/OpenID Connect – überwiegend in Umgebungen mit mehreren Hundert Entwicklern und Hunderten von Services.
+  Ergebnisse aus Kundenprojekten: Carve-out von 150 Services ohne Ausfallzeit (Scout24), Kubernetes-Plattform für 400 Entwickler (Baxter), Deployment-Zeit von über 30 auf unter 2 Minuten gesenkt (Teleson).
 faq_sheet:
-  - title: Taetigkeitsbereich
+  - title: Tätigkeitsbereich
     values:
-    - "Deutschland – Bevorzugt: Sueddeutschland, Oesterreich oder Remote"
+    - "Deutschland – bevorzugt Süddeutschland, Österreich oder remote"
   - title: Sprachkenntnisse
     values:
-    - Englisch und Deutsch
-  - title: Verfuegbarkeit
+    - Deutsch (Muttersprache), Englisch (verhandlungssicher)
+  - title: Verfügbarkeit
     values:
-    - "KW 2/2028 (10.01.2028)"
-  - title: Kompetenzen und Faehigkeiten
+    - "KW 09/2027 (01.03.2027)"
+  - title: Kompetenzen und Fähigkeiten
     values:
-      - Systemarchitektur und technisches Design verteilter Plattformen und Microservice-Systeme
-      - Backend-Entwicklung in Go, Typescript, Ruby, PHP
-      - Kubernetes Operatoren, eigene Controller und CRDs
+      - Projektleitung, technische Leitung und Umsetzung komplexer Plattformprojekte (zuletzt Team mit 15 Personen)
+      - Architektur großer verteilter Plattformen und Microservice-Systeme (gRPC, Kafka, asynchrone Kommunikation)
+      - Kubernetes-Operatoren, eigene Controller und CRDs in Go
+      - "Sicherheitsinfrastruktur: PKI, mTLS, Zero-Trust-Architekturen, SPIFFE/SPIRE, OAuth 2.0/OpenID Connect, SAML, Smartcard- und YubiKey-Authentifizierung"
       - Cloud-Infrastruktur auf AWS, GCP und Azure mit IaC (CDK, Terraform, CloudFormation)
       - CI/CD-Pipelines, Container-Orchestrierung und Platform Engineering
-      - Verteilte Systeme mit gRPC, Kafka und asynchroner Kommunikation
       - On-Premise- und Bare-Metal-Kubernetes-Cluster
-      - Frontend-Entwicklung mit React.JS
-  - title: Industriewissen
+      - Backend-Entwicklung in Go, TypeScript, Ruby und PHP; Frontend mit React
+  - title: Branchenerfahrung
     values:
-      - Finanz, Gesundheitswesen, Energieversorger, Fertigung, E-Commerce, Ruestung, Marketing
-  - title: Vorige Projektrollen
+      - Finanzwesen, Gesundheitswesen, Energieversorgung, Fertigung, E-Commerce, Rüstungsindustrie, Marketing
+  - title: Bisherige Projektrollen
     values:
-      - Software Architect / Software Developer / Dev-Ops / Platform Engineering
+      - Technical Lead / Technical Product Lead / Staff Software Developer / Softwarearchitekt / Systemarchitekt / AWS Architect / Softwareentwickler / Platform Engineering / DevOps / SRE
   - title: Ausbildung
     values:
-      - bis 2011 staatl. Realschule Höchstadt a.d. Aisch
-      - bis 2014 staatl. Berufsschule Erlangen
+      - bis 2011 Staatliche Realschule Höchstadt a. d. Aisch
+      - bis 2014 Ausbildung zum Fachinformatiker für Systemintegration (Corscience GmbH & Co. KG, Staatliche Berufsschule Erlangen)
   - title: Zertifizierungen
     values:
-      - AWS Certified Solutions Architect - Associate (SAA)
+      - AWS Certified Solutions Architect – Associate (SAA), 2022
 
 knowledge_graph:
   - title: "Programmiersprachen"
     values:
-    - "Go(lang) (+++), Python (+++), Typescript / Javascript (+++), Ruby (+++), Rust (++), PHP (++), Java (+), SQL (+)"
+    - "Go (+++), Python (+++), TypeScript / JavaScript (+++), Ruby (+++), Rust (++), PHP (++), Java (+), SQL (+)"
+  - title: "Sicherheit und Identität"
+    values:
+    - "SPIFFE / SPIRE (+++), OAuth 2.0 (+++), OpenID Connect (+++), PKI / X.509, mTLS, Zero-Trust-Architekturen, SAML, LDAP"
   - title: "Protokolle"
     values:
-    - "GRPC (+++), SPIFFE (+++), SPIRE (+++), OAuth (+++), OpenID Connect / OIDC (+++), HTTP (+++), Protobuf / GRPC (+++), MQTT (+++), SMTP (++), Kafka (++)"
+    - "gRPC / Protobuf (+++), HTTP (+++), MQTT (++), SMTP (++)"
   - title: "Compute"
     values:
-    - "Kubernetes (+++) with CRI-O / Docker / Kata, Fargate / ECS (+++), AWS Lambda (+++), Linux / MacOS administration in on-premise environments"
-  - title: "Systemueberwachung"
+    - "Kubernetes mit CRI-O / Docker / Kata (+++), Fargate / ECS (+++), AWS Lambda (+++), Linux- und macOS-Administration in On-Premise-Umgebungen"
+  - title: "Monitoring und Observability"
     values:
-    - "Prometheus (++), EFK-Stack (Elasticsearch, Fluentd, Kibana) (++), AWS Cloudwatch (+++), Datadog (++), Grafana (++)"
-  - title: "IaC - Infrastructure as Code"
+    - "Prometheus (++), EFK-Stack (Elasticsearch, Fluentd, Kibana) (++), Amazon CloudWatch (+++), Datadog (++), Grafana (++)"
+  - title: "Infrastructure as Code (IaC)"
     values:
-    - "Cloudformation (+++), Terraform (+++), AWS CDK (+++), Azure ARM (++), Ansible (++), Puppet (++)"
+    - "Kubernetes-Operator-Entwicklung (+++), CloudFormation (+++), Terraform / OpenTofu (+++), AWS CDK (+++), Azure ARM (++), Ansible (++), Puppet (++)"
   - title: "Cloud Provider"
     values:
     - "Amazon Web Services (AWS) (+++), Google Cloud Platform (++), Microsoft Azure (++)"
-  - title: "Datenbanken"
+  - title: "Datenbanken und Messaging"
     values:
-    - "PostgreSQL / CockroachDB (++), MySQL (++), Cassandra (+), Elasticsearch(++), Redis (++)"
+    - "PostgreSQL / CockroachDB (++), MySQL (++), Cassandra (+), Elasticsearch (++), Redis (++), Kafka (++)"
   - title: "Betriebssysteme"
     values:
-    - "Linux (in particular Debian, RHEL, CentOS, Ubuntu, Arch and Alpine) (+++), OsX (+++) and Windows (++)"
-  - title: "Methodologien"
+    - "Linux, insbesondere Debian, RHEL, CentOS, Ubuntu, Arch und Alpine (+++), macOS (+++), Windows (++)"
+  - title: "Methoden und Werkzeuge"
     values:
-    - "Git (+++), Scrum (+++), KanBan (+++), Test-Driven-Development (TDD) (+++)"
-  - title: "Frameworks, Testsuites"
+    - "Git (+++), Scrum (+++), Kanban (+++), Test-Driven Development (TDD) (+++)"
+  - title: "Frameworks und Test-Tools"
     values:
-    - "Go test (+++), Kubebuilder (+++), React.js (+++), Next.js (+++), Ruby on Rails (+++), Jest(+++), ZeroMQ (++)"
+    - "Go test (+++), Kubebuilder (+++), React (+++), Next.js (+), Ruby on Rails (+++), Jest (++), ZeroMQ (++)"
 
 permanent_positions:
   - start: 09/2011
     end: 12/2015
     client: Corscience GmbH & Co. KG
-    role: System Administrator
+    role: Systemadministrator
     key_points:
-      - Ausbildung als Fachinformatiker/Systemintegration
-      - "ab 6/14: Freelance part-time job"
-      - "ab 03/15: Full-time Freelancer"
+      - Ausbildung zum Fachinformatiker für Systemintegration
+      - "ab 06/2014: freiberufliche Nebentätigkeit"
+      - "ab 03/2015: hauptberuflich freiberuflich"
 links:
   - link: https://github.com/nirnanaaa
     title: GitHub
@@ -87,248 +90,263 @@ history:
     role: Technical Product Lead
     start: 06/2026
     end: ""
-    tech: Go, Istio, Kubernetes, Open Source, Produktmanagement
+    tech: Go, Istio, Kubernetes, Operator-Entwicklung, Open Source, Produktmanagement
     clientLink: www.aoe.com
     clientLogo: /clients/konfidence.svg
-    shortSummary: Projektleitung und strategische Produktausrichtung für Project Konfidence mit einem Team von 15 Personen
+    shortSummary: Projektleitung und strategische Produktausrichtung für das Open-Source-Projekt Konfidence (Team mit 15 Personen)
     invertedSortingWeight: 1
     key_points:
-    - Konfidence innerhalb von 6 Monaten nach Projekteinstieg von der Idee zur öffentlichen Open-Source-Veröffentlichung gebracht
-    - Technische Teamleitung für ein Team von 15 Personen
-    - Release-Pfad umgesetzt, der denselben Anwendungs-Build von der Entwicklungsumgebung bis in die Produktion befördert, ohne jede Änderung an der Anwendung selbst
+    - Konfidence – ein Framework, das Landschaften aus Microservices als eine deploybare Einheit auf Kubernetes und kompatiblen Laufzeitumgebungen ausrollt und betreibt – innerhalb von 6 Monaten nach Projekteinstieg von der Idee bis zur Open-Source-Veröffentlichung geführt
+    - Projektleitung und Produktverantwortung für ein 15-köpfiges Team übernommen
+    - Release-Pfad umgesetzt, der denselben Build unverändert von der Entwicklungsumgebung bis in die Produktion befördert, ohne jede Änderung an der Anwendung selbst
   - client: Wilde-IT
-    industry: Finanz
-    role: Staff Software Developer
+    industry: Finanzwesen
+    role: Staff Software Developer (Technical Lead)
     start: 10/2024
     end: "05/2026"
-    tech: Golang, Spire, Kubernetes, Zero-Trust Architekturen, TOFU (Trust on First Use)
+    tech: Go, SPIRE, Kubernetes, Zero-Trust-Architekturen, TOFU (Trust on First Use), Operator-Entwicklung, gRPC, PostgreSQL, Terraform
     clientLink: wilde-it.com
     clientLogo: /clients/wilde-it.svg
-    shortSummary: Design und Entwicklung einer Mehrstufigen, Workflow basierten Data-Processing-Pipeline
+    shortSummary: Design und Entwicklung einer mehrstufigen, workflowbasierten Dateiintegrations- und Datenverarbeitungsplattform auf Kubernetes
     invertedSortingWeight: 1
     key_points:
-    - Entwicklung einer Kubernetes-nativen Dateiintegrationsplattform in Go, verteilt auf Core-Services und Remote-Agents, mit ca. 10.000 Jobs pro Minute
-    - Workflow-Engine auf Basis einer State-Machine mit Retry, Abbruchstrategien und Flow-Control zwischen Core und Agents
-    - Erweiterbare Protokoll-Adapter fuer SFTP, SMTP und lokale Dateisysteme — neue Quellen oder Ziele lassen sich ohne Aenderungen am Core anbinden
-    - gRPC-Middleware-Kette fuer Filterung, selektive Komprimierung, PDF-Konvertierung, Tokenisierung und Templating
-    - PostgreSQL-basierte Job-Queue mit Stream-basiertem S3-Dateitransfer fuer zuverlaessige Zustellung auch bei Fehlern
-    - Kubernetes CRDs und Controller fuer Workflow-Management, RBAC mit Multi-Tenancy und Enterprise-Auth ueber LDAP, OIDC und SAML
+    - Technische Leitung eines 5-köpfigen Entwicklungsteams: Architektur, Priorisierung und Code-Reviews
+    - Kubernetes-native Dateiintegrationsplattform in Go entwickelt, verteilt auf Core-Services und Remote-Agents; gemessener Durchsatz ca. 10.000 Jobs pro Minute
+    - Workflow-Engine als State-Machine mit Retry-, Abbruch- und Flow-Control-Logik zwischen Core und Agents umgesetzt
+    - Protokoll-Adapter für SFTP, SMTP und lokale Dateisysteme sowie eine gRPC-Middleware-Kette (Filterung, selektive Komprimierung, PDF-Konvertierung, Tokenisierung, Templating) entwickelt; neue Quellen und Ziele lassen sich ohne Änderung am Core anbinden
+    - PostgreSQL-basierte Job-Queue mit streambasiertem S3-Dateitransfer umgesetzt; zuverlässige Zustellung auch bei Fehlern
+    - Kubernetes-CRDs und -Controller für das Workflow-Management entwickelt, inklusive mandantenfähigem RBAC und Enterprise-Authentifizierung über LDAP, OIDC und SAML
+    - Workload-Identität zwischen Core und Remote-Agents mit SPIRE und TOFU-Enrollment (Trust on First Use) umgesetzt; Kommunikation per mTLS ohne statische Zugangsdaten auf Kundensystemen
   - client: Teleson AG
     industry: Marketing
-    role: Dev-Ops und Platform-Engineer
+    role: DevOps- und Platform-Engineer
     start: 05/2024
     end: "10/2024"
-    tech: AWS, Golang, Saltstack, OIDC, Zero-Trust
+    tech: AWS, AWS CDK, Terraform, Amazon EKS, GitHub Actions, Go, SaltStack, OIDC, Zero Trust
     clientLink: teleson.de
     clientLogo: /clients/teleson.png
-    shortSummary: AWS Cloud Migration und Einfuehrung von Cloud und Sicherheitspraktiken
+    shortSummary: AWS-Migration, Infrastructure as Code und Einführung von Cloud- und Sicherheitspraktiken; Deployment-Zeit von über 30 auf unter 2 Minuten gesenkt
     invertedSortingWeight: 1
     key_points:
-    - Aufbau einer Go-basierten Automatisierungsinfrastruktur fuer On-Premise- und AWS-Umgebungen zur Bekaempfung haeufiger Ausfallzeiten, wodurch die Wiederherstellungszeit reduziert und volle Transparenz ueber alle deployten Services geschaffen wurde
-    - Migration manuell provisionierter Server und Infrastruktur auf Industriestandard Infrastructure as Code (CDK), wodurch die Zuverlaessigkeit der Deployments und das Vertrauen des Teams in Produktionsaenderungen gesteigert wurde
-    - Einfuehrung von CI/CD-Pipelines auf GitHub Actions zur Eliminierung manueller Deployment-Schritte, wodurch die Anzahl erforderlicher Admin-Interaktionen pro Deployment auf nahezu null reduziert wurde
-    - Einfuehrung containerisierter Architektur auf EKS als Ersatz fuer langsame EC2-Instance-Rebuilds, wodurch die Deployment-Zeit von ueber 30 Minuten auf unter 2 Minuten reduziert wurde
+    - Go-basierte Automatisierung für On-Premise- und AWS-Umgebungen aufgebaut, um häufige Ausfälle einzudämmen; kürzere Wiederherstellungszeit und vollständige Übersicht über alle deployten Services
+    - Manuell provisionierte Server und Infrastruktur nach Infrastructure as Code (AWS CDK) überführt; zuverlässigere Deployments und mehr Vertrauen des Teams in Produktionsänderungen
+    - CI/CD-Pipelines mit GitHub Actions eingeführt; manuelle Deployment-Schritte entfallen, Admin-Eingriffe pro Deployment auf nahezu null gesenkt
+    - X.509-zertifikatsbasierte IAM-Authentifizierung für den Zugriff auf AWS eingeführt (Zero Trust)
+    - Containerisierte Architektur auf Amazon EKS eingeführt und langsame EC2-Instance-Rebuilds abgelöst; Deployment-Zeit von über 30 auf unter 2 Minuten gesenkt
   - client: Juratherm GmbH
-    tech: Kubernetes, AWS, Go, IoT, Zero-Trust, OIDC, Rust, SPIFFE, SPIRE, Envoy
-    industry: Industrie
+    tech: Kubernetes, AWS, AWS CDK, Terraform, Go, Rust, IoT, MQTT, PKI, cfssl, Zero Trust, OIDC, SPIFFE, SPIRE, Envoy, Operator-Entwicklung
+    industry: Fertigung
     start: 05/2018
-    end: ""
-    role: System Architect und Dev-Ops
+    end: "laufend (Teilzeit)"
+    role: Systemarchitekt und DevOps-Engineer
     invertedSortingWeight: 1
     clientLink: juratherm.com
     clientLogo: /clients/Logo_Juratherm.svg
-    shortSummary: IoT Devices, AWS Account Management und Manufacturing Automation
+    shortSummary: Flottenmanagement für IoT-Geräte mit Zero-Trust-Identität (SPIFFE/SPIRE), AWS-Plattform und Fertigungsautomatisierung
     key_points:
-      - Konzeption und Durchfuehrung einer Zero-Downtime-Migration der kritischen On-Premise-Infrastruktur auf AWS mittels CDK und CloudFormation, wodurch eine vollstaendig codifizierte und reproduzierbare Cloud-Umgebung etabliert wurde
-      - Entwicklung eines verteilten, GRPC-basierten Druckspoolers und -servers in Go zur Automatisierung des Etikettendrucks in der Fertigung, als Ersatz fuer einen fragilen manuellen Prozess
-      - Implementierung einer Microservice-Authentifizierung mittels Smartcards und Yubikeys mit OAuth/OpenID Connect in Go zur Absicherung des Zugriffs auf verteilte Services
+      - Flottenmanagement-System für IoT-Geräte konzipiert und entwickelt (Go, MQTT); Kernaufgabe des laufenden Mandats
+      - Zero-Trust-Identität für 250 Geräte über 4 Kubernetes-Cluster mit SPIFFE/SPIRE in verschachtelter und föderierter Topologie aufgebaut; Bootstrap-CA mit cfssl, mTLS über Envoy
+      - Eigene CA für X.509-Client-Zertifikate auf Smartcards und YubiKeys aufgebaut und damit die Authentifizierung verteilter Services über OAuth 2.0/OpenID Connect in Go abgesichert
+      - Zero-Downtime-Migration der kritischen On-Premise-Infrastruktur nach AWS konzipiert und durchgeführt (AWS CDK / CloudFormation); das Team betreibt keine eigene Hardware mehr und konzentriert sich auf die Produktentwicklung
+      - Verteilten, gRPC-basierten Druck-Spooler und -Server in Go entwickelt, der den Etikettendruck in der Fertigung automatisiert und einen fragilen manuellen Prozess ablöst
   - client: EnBW AG
-    industry: Energieversorger
-    role: Software Entwickler und Dev-Ops
+    industry: Energieversorgung
+    role: Softwareentwickler und DevOps-Engineer
     start: mehrere, zuletzt 10/2022
     end: "06/2024"
-    tech: Golang, Kubernetes, Harbor, AWS, Gitlab, Vmware vRa/vRo, OIDC
+    tech: Go, Kubernetes, Harbor, AWS, GitLab, VMware vRA/vRO, SaltStack, Kubespray, Palo Alto Prisma, OIDC, Operator-Entwicklung
     clientLink: enbw.com
     clientLogo: /clients/enbw.png
-    shortSummary: Kubernetes On-Premise Infrastructure and OS patch automation tooling
+    shortSummary: On-Premise-Kubernetes-Infrastruktur und Automatisierung des Betriebssystem-Patchings für rund 3.500 Server; Bare-Metal-Cluster in unter 2 Minuten bereitgestellt
     invertedSortingWeight: 2
     key_points:
-      - Entwurf und Entwicklung eines verteilten, GRPC-basierten Patchmanagement-Systems in Go zur automatischen Aktualisierung aller Linux-Server in den Backend-Netzwerken des Unternehmens, als Ersatz fuer einen zuvor manuellen und fehleranfaelligen Prozess
-      - Entwicklung einer headless Saltstack-basierten Befehlsausfuehrungs-Engine in Go, die sichere und auditierbare Remote-Befehlsausfuehrung auf Hunderten von Servern ermoeglicht
-      - Reduzierung der Bare-Metal-Kubernetes-Bereitstellungszeit von 30 Minuten (kubespray) auf unter 2 Minuten durch Entwicklung massgeschneiderter Go-Tools, die in einem bestehenden Management-Cluster deployt werden
-      - Konfiguration von Palo Alto Prisma Laufzeitsicherheitssoftware zur Erkennung von Angriffsszenarien und Intrusion waehrend der Laufzeit von Kubernetes-Workloads, wodurch die Sicherheitslage fuer containerisierte Umgebungen gestaerkt wurde
+      - Verteiltes, gRPC-basiertes Patch-Management-System in Go entworfen und entwickelt, teils als Kubernetes-Operator; aktualisiert rund 3.500 Linux-Server in den Backend-Netzen automatisch und löst einen aufwendigen, fehleranfälligen SaltStack-Prozess ab
+      - Headless-Engine zur Befehlsausführung auf Basis von SaltStack in Go entwickelt; sichere, auditierbare Remote-Ausführung auf Hunderten von Servern
+      - Eigene Go-Tools für einen bestehenden Management-Cluster entwickelt; Bereitstellungszeit für Bare-Metal-Kubernetes-Cluster von 30 Minuten (Kubespray) auf unter 2 Minuten gesenkt
+      - Laufzeitschutz mit Palo Alto Prisma für Kubernetes-Workloads konfiguriert, um Angriffe und Einbrüche zur Laufzeit zu erkennen
   - client: Scout24 AG
-    industry: Online
-    role: Software Entwickler and Dev-Ops
-    start: 06/2019 - 11/2019, 07/2021
+    industry: Online-Marktplätze
+    role: Softwareentwickler und DevOps-Engineer
+    start: 07/2021
     end: "08/2022"
-    tech: Kubernetes, Golang, AWS, CDK, Zero-Trust, OIDC
+    tech: Kubernetes, Go, AWS, AWS CDK, Zero Trust, OIDC
     clientLink: immobilienscout24.de
     clientLogo: /clients/is24.webp
-    shortSummary: Company-wide hosting platform for microservices and AWS account migration
+    shortSummary: AWS-Account-Migration und Carve-out von 150 Services ohne Ausfallzeit
     invertedSortingWeight: 1
     key_points:
-      - Entwicklung von Kubernetes Custom Resources und Controllern in Go mit standardisierter Schnittstelle fuer Metriken, Alerts und Autoscaling fuer interne Entwickler, wodurch die durchschnittliche Deployment-Zeit von 15 auf 3 Minuten und nicht behebbare Deployment-Fehler von 1% auf unter 0,1% reduziert wurden
-      - Aufbau automatischer Backup- und Restore-Pipelines fuer 5 Kubernetes-Cluster mit Velero und einer eigenen UI, die clusteruebergreifende Service-Migration in unter 1 Minute ermoeglicht — deutlich innerhalb des 1-Stunden-RTO
-      - Durchfuehrung eines Zero-Downtime-Carve-Outs von 150 der damals 600 Services — einschließlich relationaler Datenbanken, AWS-Account-Ressourcen und Kubernetes-Workloads — in neue Organisationsstrukturen ohne Serviceunterbrechung
+      - Carve-out von 150 der damals 600 Services in neue Organisationsstrukturen ohne Ausfallzeit im Team umgesetzt und eigenverantwortlich Teilaufgaben übernommen, inklusive relationaler Datenbanken, AWS-Account-Ressourcen und Kubernetes-Workloads
+  - client: Scout24 AG
+    industry: Online-Marktplätze
+    role: Softwareentwickler und DevOps-Engineer
+    start: 06/2019
+    end: "11/2019"
+    tech: Kubernetes, Go, Python, AWS, AWS CDK, AWS STS, kiam, Velero, Zero Trust, SSO, OIDC, Operator-Entwicklung
+    clientLink: immobilienscout24.de
+    clientLogo: /clients/is24.webp
+    shortSummary: Unternehmensweite Kubernetes-Plattform für Microservices mit eigenen Operatoren und SSO für über 150 AWS-Accounts
+    invertedSortingWeight: 1
+    key_points:
+      - Kubernetes Custom Resources und Controller in Go entwickelt, die internen Entwicklern eine einheitliche Schnittstelle für Metriken, Alerts und Autoscaling bieten; durchschnittliche Deployment-Zeit von 15 auf 3 Minuten, nicht behebbare Deployment-Fehler von 1 % auf unter 0,1 % gesenkt
+      - Automatisierte Backup- und Restore-Pipelines für 5 Kubernetes-Cluster mit Velero und eigener UI aufgebaut; clusterübergreifende Service-Migration in unter 1 Minute bei einem RTO von 1 Stunde
+      - Single Sign-on für die AWS-Landschaft mit über 150 AWS-Accounts aufgebaut und betrieben, bevor AWS SSO verfügbar war; kurzlebige Zugangsdaten über AWS STS, für Kubernetes-Workloads über kiam
   - client: Klingel K - Mail Order GmbH & Co. KG
-    industry: Online Retailer
-    role: Dev-Ops
+    industry: Versandhandel / E-Commerce
+    role: DevOps-Engineer
     start: 08/2023
     end: 02/2024
-    tech: Ansible, Kubernetes, Ubuntu, K3s, PostgreSQL
+    tech: Ansible, Kubernetes, Ubuntu, K3s, PostgreSQL, Nexus, EFK/ELK
     clientLink: www.klingel-gruppe.de
     clientLogo: /clients/klingel.svg
-    shortSummary: Interim System Management and establishing a new Observability pipeline in an on-premise Environment.
+    shortSummary: Interimistische Systemadministration und Aufbau einer neuen Observability-Pipeline (On-Premise)
     invertedSortingWeight: 2
     key_points:
-      - Uebernahme der Interim-Systemadministration der Retouren-Abteilung mittels Ansible, Ubuntu und Kubernetes, um die operationelle Kontinuitaet waehrend einer Personalluecke sicherzustellen
-      - Migration von Nexus, EFK/ELK und Monitoring-Loesungen zwischen hauseigenen Rechenzentren mit minimaler Unterbrechung, wodurch eine modernisierte Observability-Pipeline etabliert wurde
-      - Implementierung automatisierter Backup-Strategien fuer die in-house betriebenen PostgreSQL-Datenbanken, wodurch eine kritische Luecke im Datenschutz geschlossen wurde
+      - Systemadministration der Retourenabteilung während einer personellen Vakanz interimistisch übernommen (Ansible, Ubuntu, Kubernetes) und den laufenden Betrieb sichergestellt
+      - Nexus, EFK/ELK-Stack und Monitoring zwischen eigenen Rechenzentren mit minimaler Unterbrechung migriert und dabei eine modernisierte Observability-Pipeline aufgebaut
+      - Automatisierte Backups für die selbst betriebenen PostgreSQL-Datenbanken eingeführt und damit eine kritische Lücke in der Datensicherung geschlossen
   - client: ADB Safegate
-    industry: Manufacturing
+    industry: Fertigung
     role: Site Reliability Engineer
     start: 08/2022
     end: "01/2023"
-    tech: Kubernetes, Golang, Rancher, On-Premise
+    tech: Kubernetes, Go, Rancher, Helmfile, On-Premise
     invertedSortingWeight: 9
     clientLink: adbsafegate.com
     clientLogo: /clients/adbsg.png
-    shortSummary: Kubernetes-based Application Edge deployments and infrastructure
+    shortSummary: Standardisierte, offlinefähige Kubernetes-Bereitstellung für Edge-Umgebungen
     key_points:
-    - Entwurf und federfuehrende Entwicklung einer standardisierten Helmfile-basierten Deployment-Pipeline, die reproduzierbare und Offline-faehige Kubernetes-Cluster-Bereitstellung ueber heterogene Edge-Umgebungen hinweg ermoeglicht
-    - Schulung und Mentoring des internen Entwicklungsteams in Kubernetes-Betrieb und fehlertoleranten Architekturmustern, wodurch das Team in die Lage versetzt wurde, Produktions-Workloads eigenstaendig zu verwalten
-
+    - Standardisierte, Helmfile-basierte Deployment-Pipeline federführend entworfen und entwickelt; reproduzierbare, offlinefähige Bereitstellung von Kubernetes-Clustern über heterogene Edge-Umgebungen hinweg
+    - Internes Entwicklungsteam in Kubernetes-Betrieb und fehlertoleranten Architekturmustern geschult und gecoacht; das Team ist damit in der Lage, Produktions-Workloads eigenständig zu verwalten
   - client: IONOS SE
-    industry: Online
-    role: Dev-Ops / Platform Engineer
+    industry: Hosting / Cloud
+    role: DevOps- / Platform-Engineer
     start: 12/2021
     end: "03/2022"
-    tech: Kubernetes, Golang
+    tech: Kubernetes, Go
     clientLink: ionos.de
     clientLogo: /clients/ionos.png
-    shortSummary: In-Hose on-premise Kubernetes Cloud Offering and automation tooling
+    shortSummary: Hauseigenes On-Premise-Kubernetes-Cloud-Angebot für über 10.000 Kunden und Automatisierungswerkzeuge in Go
     key_points:
-      - Mitarbeit am Aufbau und der Pflege einer Kubernetes-PaaS-Loesung fuer ueber 10.000 Kunden, wobei alle Go-basierten Tools durch automatisierte CI-Pipelines entwickelt und validiert wurden
+      - An Aufbau und Pflege einer Kubernetes-PaaS für über 10.000 Kunden mitgearbeitet; alle Go-basierten Werkzeuge wurden über automatisierte CI-Pipelines entwickelt und validiert
   - client: AMAN Media GmbH
     start: 08/2020
     end: "09/2021"
-    industry: Online
+    industry: E-Commerce
     role: AWS Architect / SRE
-    tech: AWS, Python, Lambda
+    tech: AWS, Lambda, Python, PHP, Jenkins, Opsgenie
     clientLink: aman.de
     clientLogo: /clients/aman.png
-    shortSummary: Cloud Architecture and implementation of scalable webshops
+    shortSummary: Cloud-Architektur und Umsetzung skalierbarer Webshops auf AWS
     key_points:
-      - Entwurf einer skalierbaren AWS-Hosting-Architektur fuer eine PHP-Webanwendung mit asynchroner Hintergrundverarbeitung, die der Plattform ermoeglicht, wachsenden Traffic ohne manuelle Eingriffe zu bewaeltigen
-      - Einfuehrung von Infrastructure as Code und automatisierten Jenkins-Deployment-Pipelines, wodurch Self-Service-Deployments fuer Entwickler ermoeglicht und manuelle Provisionierungsschritte eliminiert wurden
-      - Etablierung von Opsgenie-basierter Rufbereitschaft mit Anbindung an das Produktivsystem, wodurch die Reaktionszeit bei Incidents durch strukturiertes Alert-Routing und Triage reduziert wurde
+      - Skalierbare AWS-Hosting-Architektur für eine PHP-Webanwendung mit asynchroner Hintergrundverarbeitung entworfen; die Plattform bewältigt wachsenden Traffic ohne manuelle Eingriffe
+      - Infrastructure as Code und automatisierte Jenkins-Pipelines eingeführt; Entwickler deployen im Self-Service, manuelle Provisionierungsschritte entfallen
+      - Rufbereitschaft mit Opsgenie aufgebaut und an das Produktivsystem angebunden; strukturiertes Alert-Routing und Triage verkürzen die Reaktionszeit bei Incidents
   - client: Baxter International
-    role: Dev-Ops / SRE
+    role: DevOps / SRE
     industry: Gesundheitswesen
     start: 07/2020
-    end: ""
-    tech: Azure, Kubernetes, Golang, React.JS, GitHub Enterprise, GHEC
+    end: "12/2025"
+    tech: Azure, AKS, Kubernetes, Helm, Go, TypeScript, React, GitHub Enterprise Cloud (GHEC)
     invertedSortingWeight: 4
     clientLink: baxter.com
     clientLogo: /clients/baxter.png
-    shortSummary: Role Based Access Control Policies and Kubernetes Infrastructure
+    shortSummary: Kubernetes-Plattform (AKS) für 400 Entwickler, rollenbasierte Zugriffskontrolle und Migration auf GitHub Enterprise
     key_points:
-      - Etablierung des zuverlaessigen Betriebs von 3 AKS-Kubernetes-Clustern fuer 400 Entwickler beim Umstieg von On-Premise-Deployments, einschließlich Aufbau standardisierter Workflows und Runbooks fuer die neue Plattform
-      - Containerisierung von 25 Java-Anwendungen mit automatisierten GitHub-Workflows und Helm-basiertem Lifecycle-Management, wodurch die Vorlauf- und Bereitstellungszeit fuer Softwareänderungen von mehreren Stunden auf unter 5 Minuten reduziert wurde
-      - Migration des Quellcode-Verwaltungssystems (230 Repositories, 400 Nutzer) von Bitbucket auf GitHub Enterprise mit Implementierung von SAML, 2-Faktor-Authentifizierung und SCIM-basierter Benutzerbereitstellung zur Staerkung der Sicherheit
-      - Entwicklung von Self-Service-Tools in Go und TypeScript, die Engineering Managern die Verwaltung ihrer Teammitglieder und rollenbasierte Zugriffskontrolle in Azure AD ermoeglichen und manuelle IT-Tickets fuer Zugriffsaenderungen eliminieren
+      - Zuverlässigen Betrieb von 3 AKS-Clustern für 400 Entwickler beim Umstieg von On-Premise-Deployments aufgebaut, inklusive standardisierter Workflows und Runbooks
+      - Self-Service-Tools in Go und TypeScript entwickelt, mit denen Engineering-Manager Teammitglieder und rollenbasierte Zugriffe in Azure AD selbst verwalten; manuelle IT-Tickets für Zugriffsänderungen entfallen
+      - 25 Java-Anwendungen containerisiert, mit GitHub-Workflows automatisiert und per Helm verwaltet; Vorlaufzeit für Softwareänderungen von mehreren Stunden auf unter 5 Minuten gesenkt
+      - Quellcodeverwaltung (230 Repositories, 400 Nutzer) von Bitbucket nach GitHub Enterprise migriert und mit SAML, Zwei-Faktor-Authentifizierung und SCIM-Provisioning abgesichert
 
   - client: AutoScout24 GmbH
     start: 11/2019
     end: 04/2020
     clientLink: autoscout24.de
     clientLogo: /clients/as24.jpg
-    shortSummary: Offer management for car dealerships
+    shortSummary: Angebotsverwaltung für Autohändler
     key_points:
-      - Entwicklung einer React.JS/TypeScript-basierten Web-Anwendung fuer eine Online-Autohandelsplattform, die Autohaendlern die Verwaltung ihrer Inserate und die Echtzeit-Ueberwachung von Performance-Kennzahlen ermoeglicht
-    tech: React.JS, AWS, Golang
-    industry: Online
-    role: Software Developer
+      - Webanwendung in React und TypeScript für eine Online-Automobilbörse entwickelt, mit der Händler ihre Inserate verwalten und Performance-Kennzahlen in Echtzeit verfolgen
+    tech: React, TypeScript, AWS, Go
+    industry: Online-Marktplätze
+    role: Softwareentwickler
   - client: 100 days Software Projects GmbH
-    industry: Online
+    industry: Software
     start: 01/2018
     end: 06/2019
-    role: Software Entwickler und SRE
-    tech: React, Kubernetes, Golang, Codeship, Google Cloud Platform, Kafka, Node.JS, Jira, Linux, Nginx, MySQL, PostgreSQL
+    role: Softwareentwickler und SRE
+    tech: React, Kubernetes, Go, Codeship, Google Cloud Platform, Kafka, Node.js, Jira, Linux, Nginx, MySQL, PostgreSQL
     invertedSortingWeight: 5
     clientLink: www.100days.de
     clientLogo: /clients/logo_kleinesR.svg
-    shortSummary: On-Premise Kubernetes Setup, Cloud Collaboration Suite and Online Password Manager
+    shortSummary: On-Premise-Kubernetes, Cloud-Kollaborationssuite und Passwortmanager mit clientseitiger Verschlüsselung
     key_points:
-      - Entwicklung einer Office-Suite-aehnlichen Kollaborationsanwendung (Excel, Word) fuer KMUs in React.JS und TypeScript als browserbasierte Alternative zu Desktop-Produktivitaetstools
-      - Entwicklung eines Google-Drive-aehnlichen Cloud-Speicherdienstes mit React.JS-Frontend und Go-Backend fuer Echtzeit-Dateiverwaltung und -freigabe
-      - Entwurf und Implementierung eines Thumbnail-Generators in Go mit S3-basiertem Speicher und asynchronen Fan-Out-Worker-Pipelines fuer Hochdurchsatz-Bildverarbeitung
-      - Konzept und Architektur-Design eines webbasierten Passwortmanagers in React.JS, Go und WebAssembly mit clientseitiger Verschluesselung fuer sichere Zugangsdatenspeicherung
-      - Aufbau der On-Premise Kubernetes-Hosting- und CI-Infrastruktur mit Ansible-basierter Automatisierung als selbstverwaltete Deployment-Plattform fuer das Team
+      - Webbasierten Passwortmanager mit clientseitiger Verschlüsselung konzipiert und architektonisch entworfen (React, Go, WebAssembly)
+      - On-Premise-Hosting- und CI-Infrastruktur auf Kubernetes mit Ansible-Automatisierung aufgebaut; selbstverwaltete Deployment-Plattform für das Team
+      - Thumbnail-Generator in Go entworfen und implementiert, mit S3 als Speicher und asynchronen Fan-out-Worker-Pipelines für hohen Bilddurchsatz
+      - Browserbasierte Kollaborationsanwendung (Tabellenkalkulation, Textverarbeitung) für KMU in React und TypeScript entwickelt, als Alternative zu Desktop-Office-Programmen
+      - Cloud-Speicherdienst mit React-Frontend und Go-Backend entwickelt; Dateien lassen sich in Echtzeit verwalten und freigeben
   - client: seven point.media GmbH & Co. KG
     industry: Gesundheitswesen
     start: 03/2016
     end: 12/2019
-    role: Software Entwickler und SRE
-    tech: React, PHP, Kubernetes, AWS, GitHub
+    role: Softwareentwickler und SRE
+    tech: React, PHP, Kubernetes, AWS, Amazon EKS, GitHub
     clientLink: www.7pointmedia.com
     clientLogo: /clients/sevenpoint.png
-    shortSummary: Membership and Device Management for EMS-based training
+    shortSummary: Mitglieder- und Geräteverwaltung für EMS-Training (600 Kunden in 10 Ländern)
     key_points:
-      - Mitentwicklung einer Fitnessstudio-Verwaltungssoftware fuer 600 Kunden in 10 Laendern, mit PHP-Backend und React.JS-Frontend fuer Mitglieder- und Geraeteverwaltung
-      - Aufbau und Betrieb einer AWS/EKS-Hosting-Plattform, die Entwicklern Self-Service-Deployments ihrer PHP-Anwendungen in unter 5 Minuten ermoeglicht
+      - Verwaltungssoftware für Fitnessstudios (600 Kunden in 10 Ländern) mitentwickelt; PHP-Backend und React-Frontend für Mitglieder- und Geräteverwaltung
+      - AWS-Hosting-Plattform auf Amazon EKS aufgebaut und betrieben; Entwickler deployen ihre PHP-Anwendungen im Self-Service in unter 5 Minuten
   - client: ERAMON GmbH
     clientLogo: /clients/eramon.png
     industry: Industriebedarf
-    role: Consultant und React Coach
+    role: Consultant und React-Coach
     start: 03/2016
     end: 06/2016
-    tech: React, Webpack, Node.JS, Sass
+    tech: React, Webpack, Node.js, Sass
     invertedSortingWeight: -1
     key_points:
-      - Coaching der internen Entwickler in React.JS-Einfuehrung und modernen Frontend-Best-Practices, wodurch das Team befaehigt wurde, React-Komponenten eigenstaendig zu entwickeln und zu pflegen
-      - Integration von React-Komponenten in die bestehende Legacy-Softwareplattform zur Modernisierung der Benutzeroberflaeche ohne vollstaendigen Rewrite
+      - Interne Entwickler bei der Einführung von React und modernen Frontend-Best-Practices gecoacht; das Team ist damit in der Lage, React-Komponenten eigenständig zu entwickeln und zu pflegen
+      - React-Komponenten in die bestehende Legacy-Plattform integriert und die Oberfläche ohne vollständigen Rewrite modernisiert
   - client: VATC Technologies Inc.
-    industry: Ruestungsindustrie
+    industry: Rüstungsindustrie
     start: 03/2015
     end: 06/2016
-    role: Software Architect und Entwickler
+    role: Softwarearchitekt und -entwickler
     clientLink: vatcinc.com
     clientLogo: /clients/vatc.jpeg
-    shortSummary: Modern-Age Exercise Planning and Monitoring
+    shortSummary: Moderne Planung und Überwachung von Übungen
     key_points:
-      - Entwurf und Entwicklung einer Plattform fuer sichere Speicherung und Analyse biometrischer Daten (Fingerabdruecke, Iris, PII) mit Ruby on Rails Backend und React.JS Frontend auf AWS unter Einhaltung strenger Sicherheitsanforderungen
-      - Architektur einer Social-Media-Aggregationsplattform mittels Web-Scrapern, Twitter Firehose und Kafka-Pipelines in Cassandra, die Uebungsleitern das Einspeisen von Trainingsdaten und Analysten das Ueben von Identifikations-Workflows ermoeglicht
-    tech: React, Node.JS, Apache, Ruby on Rails, PHP, Docker, Linux, AWS, Elasticsearch, Cassandra, ArcGIS
+      - Plattform zur sicheren Speicherung und Analyse biometrischer (Fingerabdrücke, Iris) und personenbezogener Daten unter strengen Sicherheitsanforderungen entworfen und entwickelt (Ruby on Rails, React, AWS)
+      - Social-Media-Aggregationsplattform mit Web-Scrapern, Twitter Firehose und Kafka-Pipelines nach Cassandra architektonisch entworfen; Übungsleiter speisen Übungsdaten ein, Analysten trainieren Identifikations-Workflows
+    tech: React, Node.js, Apache, Ruby on Rails, PHP, Docker, Linux, AWS, Kafka, Elasticsearch, Cassandra, ArcGIS
   - client: Corscience GmbH & Co. KG
     clientLogo: /clients/corscience.svg
     industry: Gesundheitswesen
     start: 01/2015
     role: SRE
     end: 12/2016
-    tech: Debian Linux, Ansible, Docker, VMware, Ruby on Rails, React
+    tech: Debian Linux, Puppet, Ansible, Terraform, Docker, VMware, Python, Ruby on Rails, React
     invertedSortingWeight: -1
     key_points:
-      - Administration und Automatisierung der internen Debian-basierten Serverlandschaft mit Puppet und Ansible, wodurch der manuelle Wartungsaufwand reduziert und die Konsistenz ueber alle Umgebungen verbessert wurde
-      - Entwicklung von In-house-Anwendungen mit Ruby on Rails und Docker zur Optimierung interner Geschaeftsprozesse
-      - Konsolidierung von 20 Webservices auf eine Docker-basierte Hosting-Plattform, wodurch der Infrastruktur-Overhead reduziert und Deployment-Workflows vereinfacht wurden
+      - Debian-basierte Serverlandschaft mit Puppet und Ansible administriert und automatisiert; weniger manueller Wartungsaufwand und konsistente Umgebungen
+      - 20 Webservices auf eine Docker-basierte Hosting-Plattform konsolidiert; geringerer Infrastrukturaufwand und einfachere Deployments
+      - Interne Anwendungen mit Ruby on Rails und Docker entwickelt, um interne Geschäftsprozesse zu optimieren
   - client: XPANDMMI
-    industry: Online
+    industry: Online-Dienste
     start: 01/2015
-    role: Software Developer
+    role: Softwareentwickler
     end: 03/2015
     invertedSortingWeight: -1
     key_points:
-      - Entwicklung verschiedener Plattformmodule fuer ein CMS-System in PHP und Ruby on Rails zur Erweiterung der Plattformfunktionalitaet fuer kundenspezifische Anforderungen
+      - Plattformmodule für ein CMS in PHP und Ruby on Rails entwickelt, um kundenspezifische Anforderungen abzudecken
     tech: PHP, Apache, MySQL, Ruby on Rails
   - client: Jacor Online Marketing
     clientLogo: /clients/jacor.png
-    industry: Online
-    role: Software Developer
+    industry: Online-Marketing
+    role: Softwareentwickler
     start: 06/2014
     end: 12/2014
     tech: PHP, React
     invertedSortingWeight: -1
     key_points:
-      - Entwurf und Entwicklung einer Bildbewertungs- und Rating-Anwendung in PHP und React, die Nutzern das Hochladen, Pruefen und Bewerten visueller Inhalte ermoeglicht
+      - Anwendung zum Hochladen, Prüfen und Bewerten von Bildern in PHP und React entworfen und entwickelt
