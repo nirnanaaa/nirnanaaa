@@ -110,7 +110,7 @@ history:
     shortSummary: Design und Entwicklung einer mehrstufigen, workflowbasierten Dateiintegrations- und Datenverarbeitungsplattform auf Kubernetes
     invertedSortingWeight: 1
     key_points:
-    - Technische Leitung eines 5-köpfigen Entwicklungsteams: Architektur, Priorisierung und Code-Reviews
+    - Technische Leitung eines 5-köpfigen Entwicklungsteams - Architektur, Priorisierung und Code-Reviews
     - Kubernetes-native Dateiintegrationsplattform in Go entwickelt, verteilt auf Core-Services und Remote-Agents; gemessener Durchsatz ca. 10.000 Jobs pro Minute
     - Workflow-Engine als State-Machine mit Retry-, Abbruch- und Flow-Control-Logik zwischen Core und Agents umgesetzt
     - Protokoll-Adapter für SFTP, SMTP und lokale Dateisysteme sowie eine gRPC-Middleware-Kette (Filterung, selektive Komprimierung, PDF-Konvertierung, Tokenisierung, Templating) entwickelt; neue Quellen und Ziele lassen sich ohne Änderung am Core anbinden
